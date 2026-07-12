@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "B43A6AH9GR.com.tushargupta.listenin",
+          "B43A6AH9GR.com.tushargupta.listenin.dev",
+          "B43A6AH9GR.com.tushargupta.listenin.qa"
+        ],
+        "components": [
+          {
+            "/": "/listenin-site/join.html",
+            "?": { "code": "?*" },
+            "comment": "ListenIn room invite — opens the app and joins the room."
+          }
+        ]
+      }
+    ]
+  }
+}
